@@ -8,7 +8,7 @@ window.SITE_DATA = {
     "tagline": "أوراق العمل، المحاكيات التفاعلية، وروابط الأدوات، وتسليم المهام — كل ما تحتاجه لصفّك في مكان واحد.",
     "year": "2026 / 2027",
     "email": "",
-    "lastUpdated": "2026-11-08",
+    "lastUpdated": "2026-12-11",
     "accent": "#3c0af0",
     "accent2": "#b3a9e5",
     "categories": [
