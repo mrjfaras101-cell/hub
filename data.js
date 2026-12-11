@@ -115,6 +115,14 @@ window.SITE_DATA = {
           "tag": "مهمة",
           "download": true,
           "type": "task"
+        },
+        {
+          "icon": "🔗",
+          "title": "مراجعة الإختبار النهائي",
+          "url": "https://raw.githubusercontent.com/mrjfaras101-cell/hub/main/final.pdf",
+          "desc": "",
+          "tag": "مهمة",
+          "download": true
         }
       ],
       "videos": [
